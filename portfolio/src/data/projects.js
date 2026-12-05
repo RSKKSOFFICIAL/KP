@@ -36,13 +36,13 @@ I am currently in my 5th semester at St. Xavier's College, actively taking on fr
   education: [
     {
       institution: "St. Xavier's College, Ranchi",
-      degree: 'B.Sc. Animation & Interior Design',
+      degree: 'B.A. Animation & Interior Design',
       period: '2024 - 2027',
-      note: 'Currently in 5th Semester',
+      note: 'Currently in 6th Semester',
     },
     {
       institution: 'Prachin Kala Kendra, Chandigarh',
-      degree: 'Fine Arts (4-Year Programme)',
+      degree: 'Fine Arts (5-Year Programme)',
       period: '',
       note: '',
     },
@@ -162,7 +162,6 @@ It is one thing to design a space in isolation. It is another to track it from a
     cover: '3/WhatsApp Image 2026-12-05 at 6.52.48 PM (2).jpeg',
     renders: [
       { src: '3/WhatsApp Image 2026-12-05 at 6.52.48 PM (2).jpeg', caption: 'Exterior 3D Render - Evening View' },
-      { src: '3/WhatsApp Image 2026-12-05 at 6.52.48 PM.jpeg',     caption: '2D Facade Elevation' },
       { src: '3/real img 3.jpeg',                                   caption: 'Site Photo - House Under Construction' },
     ],
     drawings: [
