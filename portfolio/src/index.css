@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cream-50:  #fdfaf6;
+  --color-cream-100: #f5edd8;
+  --color-cream-200: #e8d5b0;
+  --color-gold-300:  #e8c97a;
+  --color-gold-400:  #c9a84c;
+  --color-gold-500:  #a8872e;
+  --color-ink-700:   #2a2720;
+  --color-ink-800:   #1c1a17;
+  --color-ink-900:   #0e0d09;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans:  'Inter', system-ui, sans-serif;
+}
+
+/* ── Reset & Base ─────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: auto; overflow-x: hidden; }
+body {
+  font-family: var(--font-sans);
+  background: var(--color-ink-900);
+  color: var(--color-cream-100);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  cursor: none;
+}
+h1,h2,h3,h4 { font-family: var(--font-serif); }
+img { max-width: 100%; display: block; }
+a, button { cursor: none; }
+
+/* ── Custom scrollbar ─────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--color-ink-900); }
+::-webkit-scrollbar-thumb { background: var(--color-gold-500); border-radius: 2px; }
+::selection { background: var(--color-gold-400); color: var(--color-ink-900); }
+
+/* ── Noise grain overlay ──────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* ── Utility: reveal on scroll ────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1),
+              transform 0.9s cubic-bezier(0.16,1,0.3,1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── Utility: image hover zoom ────────────────────── */
+.img-zoom { overflow: hidden; }
+.img-zoom img {
+  transition: transform 0.7s cubic-bezier(0.16,1,0.3,1);
+  will-change: transform;
+}
+.img-zoom:hover img { transform: scale(1.06); }
+
+/* ── Utility: magnetic button ─────────────────────── */
+.magnetic {
+  display: inline-block;
+  transition: transform 0.3s cubic-bezier(0.16,1,0.3,1);
+  will-change: transform;
+}
+
+/* ── Section label ────────────────────────────────── */
+.label {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold-400);
+}
+
+/* ── Gold line divider ────────────────────────────── */
+.gold-line {
+  width: 48px;
+  height: 1px;
+  background: var(--color-gold-400);
+}
+
+/* ── Marquee ──────────────────────────────────────── */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  white-space: nowrap;
+  animation: marquee 28s linear infinite;
+  will-change: transform;
+}
+.marquee-track:hover { animation-play-state: paused; }
+
+/* ── Page loader ──────────────────────────────────── */
+@keyframes loader-line {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* ── Cursor ───────────────────────────────────────── */
+.cursor-dot {
+  position: fixed;
+  top: 0; left: 0;
+  width: 8px; height: 8px;
+  background: var(--color-gold-400);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.08s linear, width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+  mix-blend-mode: difference;
+}
+.cursor-ring {
+  position: fixed;
+  top: 0; left: 0;
+  width: 36px; height: 36px;
+  border: 1px solid var(--color-gold-400);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99998;
+  transform: translate(-50%, -50%);
+  transition: transform 0.18s cubic-bezier(0.16,1,0.3,1),
+              width 0.35s ease, height 0.35s ease, opacity 0.3s ease;
+  opacity: 0.6;
+}
+.cursor-dot.hovering  { width: 12px; height: 12px; }
+.cursor-ring.hovering { width: 60px; height: 60px; opacity: 0.3; }
+.cursor-dot.clicking  { transform: translate(-50%,-50%) scale(0.6); }
+
+/* ── Project card hover overlay ───────────────────── */
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(14,13,9,0.92) 0%, rgba(14,13,9,0.3) 60%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+}
+.project-cover:hover .project-overlay { opacity: 1; }
+.project-cover:hover img { transform: scale(1.06); }
+
+/* ── Split text animation ─────────────────────────── */
+@keyframes char-in {
+  from { opacity: 0; transform: translateY(100%); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.char { display: inline-block; overflow: hidden; }
+.char span { display: inline-block; }
