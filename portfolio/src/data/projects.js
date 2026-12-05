@@ -161,7 +161,7 @@ It is one thing to design a space in isolation. It is another to track it from a
     tags: ['Residential', 'Exterior Render', 'Interior Render', 'Floor Plan', '2D Elevation'],
     cover: '3/WhatsApp Image 2026-12-05 at 6.52.48 PM (2).jpeg',
     renders: [
-      { src: '3/WhatsApp Image 2026-12-05 at 6.52.48 PM (2).jpeg', caption: 'Exterior 3D Render - Evening View' },
+      { src: '3/WhatsApp Image 2026-12-05 at 6.52.48 PM (2).jpeg', caption: 'Exterior 3D Render' },
       { src: '3/real img 3.jpeg',                                   caption: 'Site Photo - House Under Construction' },
     ],
     drawings: [
