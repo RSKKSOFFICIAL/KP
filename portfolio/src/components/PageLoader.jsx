@@ -51,16 +51,17 @@ export default function PageLoader({ onDone }) {
       }}
     >
       {/* Logo */}
-      <p style={{
-        fontFamily: 'var(--font-serif)',
-        fontSize: 'clamp(2rem, 6vw, 3.5rem)',
-        fontWeight: 300,
-        color: 'var(--color-cream-100)',
-        letterSpacing: '0.08em',
-        marginBottom: '3rem',
-      }}>
-        Kalyani <em style={{ color: 'var(--color-gold-400)' }}>Kumari</em>
-      </p>
+      <img
+        src="/logo.svg"
+        alt="Kalyani Kumari"
+        style={{
+          height: 'clamp(60px, 12vw, 100px)',
+          width: 'auto',
+          marginBottom: '3rem',
+          filter: 'brightness(0) invert(1) sepia(1) saturate(1.5) hue-rotate(5deg)',
+          opacity: 0.9,
+        }}
+      />
 
       {/* Progress bar */}
       <div style={{ width: 'clamp(200px, 40vw, 320px)', height: '1px', background: 'rgba(255,255,255,0.1)', position: 'relative' }}>

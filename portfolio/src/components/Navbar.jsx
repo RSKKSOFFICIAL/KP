@@ -38,17 +38,18 @@ export default function Navbar() {
           padding: '1.25rem clamp(1rem,5vw,2rem)',
           display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         }}>
-          {/* Wordmark */}
-          <a href="#hero" style={{ textDecoration: 'none' }}>
-            <span style={{
-              fontFamily: 'var(--font-serif)',
-              fontSize: 'clamp(1rem,2.5vw,1.2rem)',
-              fontWeight: 300,
-              letterSpacing: '0.1em',
-              color: 'var(--color-cream-100)',
-            }}>
-              KK<span style={{ color: 'var(--color-gold-400)', margin: '0 0.3em' }}>·</span>Studio
-            </span>
+          {/* Logo image */}
+          <a href="#hero" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
+            <img
+              src="/logo.svg"
+              alt="Kalyani Kumari - Interior Designer"
+              style={{
+                height: scrolled ? '44px' : '52px',
+                width: 'auto',
+                transition: 'height 0.4s ease',
+                filter: 'brightness(0) invert(1) sepia(1) saturate(2) hue-rotate(5deg)',
+              }}
+            />
           </a>
 
           {/* Desktop links */}
