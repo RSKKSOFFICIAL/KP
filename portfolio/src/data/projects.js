@@ -32,7 +32,7 @@ export const profile = {
 
 My work spans full residential designs, institutional spaces, and focused room studies. From the first line drawn in AutoCAD to the final lighting tweak in a 3D render, I am involved in every step. That hands-on commitment shows in the work - and that is what this portfolio is about.
 
-I am currently in my 5th semester at St. Xavier's College, actively taking on freelance projects alongside my studies.`,
+I am currently in my 6th semester at St. Xavier's College, actively taking on freelance projects alongside my studies.`,
   education: [
     {
       institution: "St. Xavier's College, Ranchi",
