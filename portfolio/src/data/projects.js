@@ -132,7 +132,7 @@ Thirteen 3D renders across all spaces. Each one rendered multiple times until th
 
 I spent a long time thinking about what makes a learning space feel alive. The answer I landed on was lighting and materiality. I designed a layered lighting system - cove lighting with warm amber tones, recessed task lighting over each workstation, and backlit vertical slat panels as accent columns. The result is a lab that feels more like a professional studio than a classroom.
 
-Five camera angles were rendered to capture the full spatial experience - from the wide shot showing the entire workstation layout to close-up views of the display wall, the rear corridor, and the ambient evening atmosphere. This project was submitted as part of my fifth semester assessment and represents some of my most detailed 3D work to date.`,
+Five camera angles were rendered to capture the full spatial experience - from the wide shot showing the entire workstation layout to close-up views of the display wall, the rear corridor, and the ambient evening atmosphere. This project was submitted as part of my 5th semester assessment and represents some of my most detailed 3D work to date.`,
     tags: ['Academic', 'Institutional', 'Computer Lab', '3D Render', 'Lighting Design'],
     cover: '2/base 1.png',
     renders: [

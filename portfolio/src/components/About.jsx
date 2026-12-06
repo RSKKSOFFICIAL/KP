@@ -121,7 +121,7 @@ export default function About() {
                 { n: '4+',   l: 'Projects Completed' },
                 { n: '13',   l: 'Rooms Designed' },
                 { n: '100%', l: 'Dedication' },
-                { n: '5th',  l: 'Semester' },
+                { n: '6th',  l: 'Semester' },
               ].map((s) => (
                 <div key={s.l} style={{
                   background: 'var(--color-ink-800)',

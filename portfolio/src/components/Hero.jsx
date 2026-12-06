@@ -205,7 +205,7 @@ export default function Hero() {
         {[
           { num: '4+',  label: 'Projects'       },
           { num: '2',   label: 'Years Learning'  },
-          { num: '5th', label: 'Semester'        },
+          { num: '6th', label: 'Semester'        },
           { num: '∞',   label: 'Passion'         },
         ].map((s) => (
           <div key={s.label} className="hero-counter" style={{ textAlign: 'center', opacity: 0 }}>
